@@ -1,0 +1,1 @@
+# Archer-C2300-OpenWRT-Linux-6.18-build-Latest-Release-Full-Support-2.4ghz-5ghz
